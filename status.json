@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:15:11.967Z",
+  "generated_at": "2026-11-29T11:22:15.970Z",
   "rule_version": "v1.6",
   "coverage": {
     "companies": 10047,
@@ -7,8 +7,8 @@
     "simplified_names": 10047
   },
   "source_breakdown": {
-    "rule": 9912,
-    "admin": 135,
+    "rule": 9911,
+    "admin": 136,
     "llm": 0
   },
   "scope": "US-listed equities (SEC EDGAR) + ASX-listed equities"
