@@ -182,8 +182,8 @@
                     "simplified_names": 10047
                   },
                   "source_breakdown": {
-                    "rule": 9911,
-                    "admin": 136,
+                    "rule": 9910,
+                    "admin": 137,
                     "llm": 0
                   },
                   "scope": "US-listed equities (SEC EDGAR) and Australian equities (ASX)"
